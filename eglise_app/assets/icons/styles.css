@@ -1,0 +1,50 @@
+/* Conteneur de cartes */
+.card {
+  padding: 1rem;
+  border-radius: 12px;
+  border: 1px solid #e6e6e6;
+  background: #ffffff;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.06);
+  transition: transform 0.08s ease, box-shadow 0.2s ease;
+}
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(0,0,0,0.1);
+}
+
+/* En-tête icône + titre */
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+/* Bouton primaire custom */
+.st-button > button, .btn-primary {
+  background: linear-gradient(135deg, #4b6cb7 0%, #182848 100%);
+  color: #fff !important;
+  border: none;
+  border-radius: 10px;
+  padding: 0.6rem 1rem;
+}
+.st-button > button:hover, .btn-primary:hover {
+  filter: brightness(1.08);
+}
+
+/* Tableau Streamlit */
+[data-testid="stTable"] {
+  font-size: 0.95rem;
+}
+
+/* Petits badges de service */
+.badge {
+  display: inline-block;
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  background: #eef2ff;
+  color: #223;
+  border: 1px solid #dfe3ff;
+  margin-right: 6px;
+}
